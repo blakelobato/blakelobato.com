@@ -137,7 +137,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute)}
 <section id="work"><div class="wrap two">
  <div class="lead">
   <h2>One fault rarely stays put</h2>
-  <p>At ASCA Inc. in Redondo Beach, California, Blake worked on fault propagation and fault analysis: tracing how a single failure moves through a system and what it takes down with it.</p>
+  <p>At ASCA Inc. in Redondo Beach, California, Blake worked on fault propagation and failure modes for a Small Business Innovation Research (SBIR) proposal.</p><p>The analysis ran in two directions: forward, stepping through time in finite increments to see how a failure spreads, and retroactively, working back from a failure to find what started it.</p>
   <p>Pick any part of this simplified satellite to fail it and watch where the fault goes.</p>
  </div>
  <div>
@@ -147,7 +147,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute)}
  </div>
 </div></section>
 
-<section id="project" class="band"><div class="wrap two">
+<section style="padding-top:0"><div class="wrap two"><h2>Tested before it flies</h2><div class="lead"><p>At Raytheon Technologies (RTX), Blake worked on space satellite systems, including time on the test floor for acceptance testing.</p><p>Acceptance testing is where finished hardware has to show it meets its requirements before it is delivered.</p></div></div></section><section id="project" class="band"><div class="wrap two">
  <div>
   <canvas id="rock" role="img" aria-label="Drawing of an asteroid that changes with the brightness and reflectivity sliders"></canvas>
   <div class="read" id="diam"></div>
@@ -201,8 +201,8 @@ const STOPS=[
  ['Bishop Gorman','Bishop Gorman High School','Las Vegas, Nevada. Where it started, in the classroom and in high school athletics.'],
  ['Arizona','University of Arizona','B.S. in Aerospace Engineering, with minors in Mechanical Engineering and in Statistics & Data Science.'],
  ['Johns Hopkins','Johns Hopkins University','M.S. in Space Systems Engineering.'],
- ['ASCA','ASCA Inc.','Redondo Beach, California. Fault propagation and fault analysis.'],
- ['Raytheon (RTX)','Raytheon Technologies (RTX)','Systems engineering on space satellite systems and missile defense platforms.']];
+ ['ASCA','ASCA Inc.','Redondo Beach, California. Fault propagation and failure modes for a Small Business Innovation Research (SBIR) proposal, traced forward in finite time steps and retroactively from the failure.'],
+ ['Raytheon (RTX)','Raytheon Technologies (RTX)','Systems engineering on space satellite systems and missile defense platforms, including time on the test floor for acceptance testing.']];
 let sel=4;
 STOPS.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s[0];b.onclick=()=>pick(i);$('stops').append(b)});
 function pick(i){sel=i;[...$('stops').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('dT').textContent=STOPS[i][1];$('dP').textContent=STOPS[i][2];if(calm)drawOrbit()}
