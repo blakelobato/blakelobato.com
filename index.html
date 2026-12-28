@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blake Lobato | Aerospace Engineer</title>
+<meta name="description" content="Blake Lobato is an aerospace engineer from Las Vegas and Los Angeles, California, working in space systems, missile defense and fault analysis.">
+<meta name="theme-color" content="#090c13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23090c13'/%3E%3Cellipse cx='16' cy='16' rx='12' ry='5' fill='none' stroke='%23a9c6dc' stroke-width='2' transform='rotate(-28 16 16)'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ff5436'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/saira@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/saira-extra-condensed@5/700.css">
+<style>
+:root{--bg:#090c13;--panel:#111722;--line:#273142;--text:#eaf0f5;--mute:#9dabbb;--hot:#ff5436;--ice:#a9c6dc;--amber:#ffb545;
+--disp:"Saira Extra Condensed","Arial Narrow",Impact,sans-serif;--body:"Saira Variable",Saira,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 var(--body)}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(9,12,19,.93);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;height:62px}
+.brand{font:700 1.5rem/1 var(--disp);text-decoration:none;margin-right:auto}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--text)}
+.btn{display:inline-block;background:var(--hot);color:#160501;font-weight:650;border:0;border-radius:4px;padding:10px 18px;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#ff745b}
+h1,h2,h3{font-family:var(--disp);font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:clamp(5rem,13vw,10.5rem);line-height:.82}
+h2{font-size:clamp(2.7rem,5.5vw,4.5rem);line-height:.95}
+h3{font-size:1.9rem;line-height:1.05}
+p{margin:0;max-width:62ch}
+.mute{color:var(--mute)}
+
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;min-height:min(690px,calc(100vh - 130px));gap:10px}
+.intro{position:relative;z-index:1;padding:44px 0;pointer-events:none}
+.intro a{pointer-events:auto}
+.intro p{font-size:1.25rem;line-height:1.5;margin:26px 0 28px;max-width:34ch}
+#orbit{width:100%;aspect-ratio:1;display:block;touch-action:pan-y;cursor:grab}
+#orbit:active{cursor:grabbing}
+.stops{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--line)}
+.stops button{background:none;border:0;border-top:3px solid transparent;border-right:1px solid var(--line);padding:16px 14px 18px;text-align:left;line-height:1.25;color:var(--mute)}
+.stops button:last-child{border-right:0}
+.stops button:hover{color:var(--text)}
+.stops [aria-pressed=true]{border-top-color:var(--hot);background:var(--panel);color:var(--text)}
+.detail{display:grid;grid-template-columns:1fr 1.4fr;gap:32px;padding:34px 0 0;min-height:170px;align-items:start}
+
+section{padding:96px 0}
+.two{display:grid;grid-template-columns:1fr 1.35fr;gap:56px;align-items:center}
+.two>*{min-width:0}
+.lead h2{margin-bottom:20px}
+.lead p+p{margin-top:14px}
+.band{background:var(--panel);border-block:1px solid var(--line)}
+svg .edge{stroke:#3b485c;stroke-width:2;fill:none;transition:stroke .3s}
+svg .edge.on{stroke:var(--hot);stroke-width:3}
+svg .node{cursor:pointer}
+svg .node rect{fill:#182130;stroke:#50627a;stroke-width:1.5;transition:fill .3s,stroke .3s}
+svg .node text{fill:var(--text);font:500 15px var(--body);text-anchor:middle;pointer-events:none}
+svg .node:hover rect{stroke:var(--ice)}
+svg .node.on rect{fill:var(--hot);stroke:var(--hot)}
+svg .node.on text,svg .node.src text{fill:#160501}
+svg .node.src rect{fill:var(--amber);stroke:var(--amber)}
+svg .node:focus-visible{outline:none}
+svg .node:focus-visible rect{stroke:var(--amber);stroke-width:4}
+.status{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-top:14px;min-height:46px}
+.ghost{background:none;border:1px solid #50627a;border-radius:4px;padding:8px 16px;flex:none}
+.ghost:hover{border-color:var(--text)}
+
+#rock{width:100%;height:330px;display:block}
+.read{font:700 3.6rem/1 var(--disp);font-variant-numeric:tabular-nums}
+label{display:block;margin-top:18px}
+label span{display:flex;justify-content:space-between}
+label b{font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--hot);height:28px}
+.links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:26px;align-items:center}
+
+.lights{display:flex;justify-content:center;gap:clamp(8px,2vw,22px);margin:38px 0 26px}
+.lights i{width:clamp(44px,9vw,92px);aspect-ratio:1;border-radius:50%;background:#1a212d;border:3px solid #2d3849}
+.lights i.on{background:#ff2f1c;border-color:#ff8a78;box-shadow:0 0 44px rgba(255,47,28,.55)}
+.start{text-align:center}
+.start p{margin:14px auto 0}
+#go{width:100%;background:none;border:1px solid var(--line);border-radius:6px;padding:0 16px 30px;touch-action:manipulation}
+#go:hover{border-color:#50627a}
+#msg{display:block;font:700 2.4rem/1.1 var(--disp);min-height:2.7rem}
+
+.life{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:40px}
+.life div{border-top:3px solid var(--ice);padding-top:18px}
+.life h3{margin-bottom:8px}
+.contact ul{list-style:none;padding:0;margin:40px 0 0}
+.contact li a{display:grid;grid-template-columns:1fr 1.4fr auto;gap:20px;align-items:baseline;padding:20px 0;border-top:1px solid var(--line);text-decoration:none}
+.contact li a:hover h3{color:var(--hot)}
+.contact li:first-child h3{font-size:3rem}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute)}
+
+@media(max-width:860px){
+ nav{display:none}
+ .hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0}
+ .intro{padding:44px 0 0}
+ #orbit{margin-top:-30px}
+ .stops{grid-template-columns:1fr 1fr}
+ .stops button{border-bottom:1px solid var(--line)}
+ .stops button:last-child{grid-column:1/-1}
+ .detail,.two,.life{grid-template-columns:minmax(0,1fr);gap:28px}
+ .detail{gap:12px;min-height:230px}
+ section{padding:68px 0}
+ .contact li a{grid-template-columns:1fr auto}
+ .contact li a span.mute{grid-column:1/-1;grid-row:2}
+ svg .node text{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="brand" href="#top">Blake Lobato</a>
+ <nav aria-label="Main"><a href="#work">Work</a><a href="#project">Project</a><a href="#start">Lights out</a><a href="#life">Off the clock</a></nav>
+ <a class="btn" href="https://www.linkedin.com/in/blake-l-b436bb170/">LinkedIn</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+ <div class="intro">
+  <h1>Blake Lobato</h1>
+  <p>Aerospace engineer working across space systems and defense technology. Las Vegas and Los Angeles, California.</p>
+  <a class="btn" href="#work">See the work</a>
+ </div>
+ <canvas id="orbit" role="img" aria-label="Five satellites orbiting a planet, one for each stop in Blake's education and career. Use the buttons below to choose one."></canvas>
+</div></div>
+<div class="wrap">
+ <div class="stops" id="stops" role="group" aria-label="Education and career"></div>
+ <div class="detail" aria-live="polite"><h3 id="dT"></h3><p id="dP"></p></div>
+</div>
+
+<section id="work"><div class="wrap two">
+ <div class="lead">
+  <h2>One fault rarely stays put</h2>
+  <p>At ASCA Inc. in Redondo Beach, California, Blake worked on fault propagation and fault analysis: tracing how a single failure moves through a system and what it takes down with it.</p>
+  <p>Pick any part of this simplified satellite to fail it and watch where the fault goes.</p>
+ </div>
+ <div>
+  <svg id="fault" viewBox="0 0 640 400" width="100%" role="group" aria-label="Simplified satellite fault diagram"></svg>
+  <div class="status"><p id="fMsg" aria-live="polite">All systems nominal.</p><button class="ghost" id="fReset">Reset</button></div>
+  <p class="mute">A teaching example, not a real spacecraft.</p>
+ </div>
+</div></section>
+
+<section id="project" class="band"><div class="wrap two">
+ <div>
+  <canvas id="rock" role="img" aria-label="Drawing of an asteroid that changes with the brightness and reflectivity sliders"></canvas>
+  <div class="read" id="diam"></div>
+  <label><span>Absolute magnitude (lower is brighter)<b id="hV"></b></span><input id="h" type="range" min="10" max="26" step="0.1" value="18"></label>
+  <label><span>Reflectivity (albedo)<b id="aV"></b></span><input id="a" type="range" min="0.03" max="0.5" step="0.01" value="0.15"></label>
+ </div>
+ <div class="lead">
+  <h2>How big is that asteroid?</h2>
+  <p>Telescopes measure an asteroid's brightness, not its size. In this project, Blake trained machine learning models on NASA/JPL small-body data to predict diameter, compared several approaches, and settled on a random forest.</p>
+  <p>He published the write-up in The Startup on Medium and built a Plotly Dash app to compare predictions with known diameters.</p>
+  <p class="mute">The sliders use the standard astronomy formula for estimating size from brightness, not his model.</p>
+  <div class="links"><a class="btn" href="https://medium.com/swlh/predicting-asteroids-diameter-using-machine-learning-e1da883c2196">Read the article</a><a href="https://github.com/blakelobato/Predicting-Asteroid-Diameter-Dash">See the code</a></div>
+ </div>
+</div></section>
+
+<section id="start"><div class="wrap start">
+ <h2>Lights out on the Strip</h2>
+ <p>Five red lights come on. When they all go dark, tap as fast as you can.</p>
+ <button id="go" style="margin-top:30px"><span class="lights" id="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="msg" aria-live="polite">Tap to start</span><span class="mute" id="best">Space bar works too</span></button>
+</div></section>
+
+<section id="life" class="band"><div class="wrap">
+ <h2>Off the clock</h2>
+ <div class="life">
+  <div><h3>Chargers Sundays</h3><p class="mute">All in on the Los Angeles Chargers.</p></div>
+  <div><h3>Golden Knights nights</h3><p class="mute">Hockey belongs in the desert. Vegas proved it.</p></div>
+  <div><h3>Salt water and pine</h3><p class="mute">Beach and ocean one weekend, mountains and forest the next.</p></div>
+ </div>
+</div></section>
+
+<section class="contact" id="links"><div class="wrap">
+ <h2>Find Blake</h2>
+ <ul>
+  <li><a href="https://www.linkedin.com/in/blake-l-b436bb170/"><h3>LinkedIn</h3><span class="mute">Experience and the best way to get in touch</span><span aria-hidden="true">↗</span></a></li>
+  <li><a href="https://github.com/blakelobato"><h3>GitHub</h3><span class="mute">Data science and machine learning code</span><span aria-hidden="true">↗</span></a></li>
+  <li><a href="https://www.youtube.com/@blakelobato3754"><h3>YouTube</h3><span class="mute">Blake's channel</span><span aria-hidden="true">↗</span></a></li>
+  <li><a href="https://www.maxpreps.com/nv/las-vegas/bishop-gorman-gaels/athletes/blake-lobato/?careerid=bvo6mnmlor5aa"><h3>MaxPreps</h3><span class="mute">High school athletics at Bishop Gorman</span><span aria-hidden="true">↗</span></a></li>
+ </ul>
+</div></section>
+</main>
+<footer><div class="wrap">Blake Lobato, aerospace engineer</div></footer>
+
+<script>
+const $=id=>document.getElementById(id), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function fit(c){const d=Math.min(devicePixelRatio||1,2),w=c.clientWidth,h=c.clientHeight;
+ if(c.width!==Math.round(w*d)||c.height!==Math.round(h*d)){c.width=Math.round(w*d);c.height=Math.round(h*d)}
+ const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);return[x,w,h]}
+
+/* ---- Career: edit the text here ---- */
+const STOPS=[
+ ['Bishop Gorman','Bishop Gorman High School','Las Vegas, Nevada. Where it started, in the classroom and in high school athletics.'],
+ ['Arizona','University of Arizona','B.S. in Aerospace Engineering, with minors in Mechanical Engineering and in Statistics & Data Science.'],
+ ['Johns Hopkins','Johns Hopkins University','M.S. in Space Systems Engineering.'],
+ ['ASCA','ASCA Inc.','Redondo Beach, California. Fault propagation and fault analysis.'],
+ ['Raytheon (RTX)','Raytheon Technologies (RTX)','Systems engineering on space satellite systems and missile defense platforms.']];
+let sel=4;
+STOPS.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s[0];b.onclick=()=>pick(i);$('stops').append(b)});
+function pick(i){sel=i;[...$('stops').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('dT').textContent=STOPS[i][1];$('dP').textContent=STOPS[i][2];if(calm)drawOrbit()}
+
+/* ---- Orbit map ---- */
+const oc=$('orbit');let yaw=.5,pitch=.42,t=0,drag=null,moved=0,sats=[];
+const stars=Array.from({length:90},(_,i)=>[(i*.61803)%1,(i*.75488)%1,.4+(i%5)*.22]);
+const ORB=[[.50,.15,0],[.60,-.45,1.3],[.70,.55,2.5],[.80,-.2,3.7],[.92,.3,5.2]];
+function rot(p){let[x,y,z]=p,c=Math.cos(yaw),s=Math.sin(yaw);[x,z]=[x*c-z*s,x*s+z*c];c=Math.cos(pitch);s=Math.sin(pitch);[y,z]=[y*c-z*s,y*s+z*c];return[x,y,z]}
+function orb(o,a){const[r,inc]=o,x=Math.cos(a)*r,z=Math.sin(a)*r;return rot([x,z*Math.sin(inc),z*Math.cos(inc)])}
+function drawOrbit(){const[g,w,h]=fit(oc),R=Math.min(w,h)*.49,cx=w/2,cy=h/2,pr=R*.36,P=p=>[cx+p[0]*R,cy-p[1]*R];
+ stars.forEach(s=>{g.fillStyle='rgba(169,198,220,'+s[2]*.45+')';g.fillRect(s[0]*w,s[1]*h,s[2]*1.6,s[2]*1.6)});
+ const path=front=>ORB.forEach((o,i)=>{g.strokeStyle=i===sel?'#ff5436':'rgba(169,198,220,.34)';g.lineWidth=i===sel?2.2:1;
+  for(let k=0;k<120;k++){const a=orb(o,k/120*6.2832),b=orb(o,(k+1)/120*6.2832);if((a[2]>0)!==front)continue;
+   const A=P(a),B=P(b);g.beginPath();g.moveTo(...A);g.lineTo(...B);g.stroke()}});
+ path(false);
+ const gr=g.createRadialGradient(cx-pr*.5,cy-pr*.55,pr*.1,cx,cy,pr);gr.addColorStop(0,'#41607c');gr.addColorStop(.55,'#1b2c40');gr.addColorStop(1,'#0c131e');
+ g.fillStyle=gr;g.beginPath();g.arc(cx,cy,pr,0,7);g.fill();
+ g.strokeStyle='rgba(169,198,220,.2)';g.lineWidth=1;
+ const arc=f=>{g.beginPath();let pen=false;for(let k=0;k<=60;k++){const p=rot(f(k/60*6.2832));if(p[2]>0){const q=[cx+p[0]*pr,cy-p[1]*pr];pen?g.lineTo(...q):g.moveTo(...q);pen=true}else pen=false}g.stroke()};
+ for(let m=0;m<6;m++){const q=m/6*Math.PI+t*.12;arc(a=>[Math.cos(a)*Math.cos(q),Math.sin(a),Math.cos(a)*Math.sin(q)])}
+ [-.6,-.3,0,.3,.6].forEach(l=>arc(a=>[Math.cos(a)*Math.sqrt(1-l*l),l,Math.sin(a)*Math.sqrt(1-l*l)]));
+ path(true);
+ sats=ORB.map((o,i)=>{const p=orb(o,o[2]+t*.32/Math.pow(o[0],1.5)),q=P(p);return{i,x:q[0],y:q[1],hid:p[2]<0&&Math.hypot(q[0]-cx,q[1]-cy)<pr}});
+ g.font='600 15px "Saira Variable",sans-serif';g.textBaseline='middle';
+ sats.forEach(s=>{if(s.hid)return;const on=s.i===sel;g.fillStyle=on?'#ff5436':'#a9c6dc';g.save();g.translate(s.x,s.y);g.rotate(-.5);
+  g.fillRect(-4,-4,8,8);g.fillRect(-15,-2.5,9,5);g.fillRect(6,-2.5,9,5);g.restore();
+  if(on){const n=STOPS[s.i][0],tw=g.measureText(n).width,left=s.x+24+tw>w;g.fillStyle='rgba(9,12,19,.8)';const lx=left?s.x-24-tw:s.x+22;g.fillRect(lx-5,s.y-12,tw+10,24);g.fillStyle='#eaf0f5';g.fillText(n,lx,s.y+1)}})}
+oc.onpointerdown=e=>{drag=[e.clientX,e.clientY];moved=0;oc.setPointerCapture(e.pointerId)};
+oc.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag[0],dy=e.clientY-drag[1];moved+=Math.abs(dx)+Math.abs(dy);yaw-=dx*.007;pitch=Math.max(-1.3,Math.min(1.3,pitch+dy*.007));drag=[e.clientX,e.clientY];if(calm)drawOrbit()};
+oc.onpointercancel=()=>drag=null;
+oc.onpointerup=e=>{drag=null;if(moved>8)return;const r=oc.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+ const n=sats.filter(s=>!s.hid).map(s=>[Math.hypot(s.x-x,s.y-y),s.i]).sort((a,b)=>a[0]-b[0])[0];if(n&&n[0]<36)pick(n[1])};
+let vis=true,last=0;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(oc);
+function loop(n){const d=Math.min(.05,(n-last)/1000);last=n;if(vis){t+=d;if(!drag)yaw+=d*.04;drawOrbit()}requestAnimationFrame(loop)}
+pick(4);drawOrbit();if(!calm)requestAnimationFrame(loop);
+
+/* ---- Fault propagation ---- */
+const N={solar:['Solar array',90,45],batt:['Battery',90,150],bus:['Power bus',90,255],star:['Star tracker',320,45],cpu:['Flight computer',320,150],wheel:['Reaction wheels',320,255],radio:['Radio',90,360],point:['Pointing',550,150],pay:['Payload',550,255],down:['Downlink',550,360]};
+const E=[['solar','batt'],['batt','bus'],['bus','cpu'],['bus','wheel'],['bus','radio'],['star','cpu'],['cpu','wheel'],['wheel','point'],['point','pay'],['pay','down'],['radio','down']];
+const F=$('fault'),NS='http://www.w3.org/2000/svg',mk=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
+const edges=E.map(([a,b])=>({a,b,el:mk('line',{class:'edge',x1:N[a][1],y1:N[a][2],x2:N[b][1],y2:N[b][2]},F)})),nodes={};let timers=[];
+for(const k in N){const[l,x,y]=N[k],g=mk('g',{class:'node',tabindex:0,role:'button','aria-label':'Fail '+l},F);mk('rect',{x:x-78,y:y-24,width:156,height:48,rx:5},g);mk('text',{x,y:y+5},g).textContent=l;g.onclick=()=>fail(k);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fail(k)}};nodes[k]=g}
+function clear(){timers.forEach(clearTimeout);timers=[];for(const k in nodes)nodes[k].setAttribute('class','node');edges.forEach(e=>e.el.setAttribute('class','edge'));$('fMsg').textContent='All systems nominal.'}
+function fail(k){clear();const dep={[k]:0},q=[k];nodes[k].setAttribute('class','node src');
+ while(q.length){const a=q.shift();edges.filter(e=>e.a===a).forEach(e=>{const d=dep[a]+1;timers.push(setTimeout(()=>e.el.setAttribute('class','edge on'),calm?0:d*420-210));
+  if(!(e.b in dep)){dep[e.b]=d;q.push(e.b);timers.push(setTimeout(()=>nodes[e.b].setAttribute('class','node on'),calm?0:d*420))}})}
+ const n=Object.keys(dep).length-1;$('fMsg').textContent=N[k][0]+' failed. '+(n?n+' more '+(n===1?'part is':'parts are')+' affected.':'Nothing else is affected.')}
+$('fReset').onclick=clear;
+
+/* ---- Asteroid size: D(km) = 1329 / sqrt(albedo) * 10^(-H/5) ---- */
+const craters=[[-.35,-.2,.2],[.25,.28,.26],[.32,-.38,.13],[-.15,.42,.12],[-.55,.2,.1],[.6,0,.1]];
+function rock(){const H=+$('h').value,A=+$('a').value,D=1329/Math.sqrt(A)*Math.pow(10,-H/5);
+ $('hV').textContent=H.toFixed(1);$('aV').textContent=A.toFixed(2);
+ $('diam').textContent=D>=1?D.toFixed(1)+' km across':Math.round(D*1000)+' m across';
+ const[g,w,h]=fit($('rock')),r=34+(Math.log10(D)+2)/4*115,L=Math.round(20+A*52),cx=w/2,cy=h/2;
+ const gr=g.createRadialGradient(cx-r*.45,cy-r*.5,r*.1,cx,cy,r*1.15);gr.addColorStop(0,`hsl(28 14% ${L+22}%)`);gr.addColorStop(1,`hsl(24 14% ${L*.4}%)`);
+ g.fillStyle=gr;g.beginPath();for(let k=0;k<=90;k++){const a=k/90*6.28319,q=r*(1+.07*Math.sin(3*a+1)+.045*Math.sin(5*a)+.02*Math.sin(11*a));g.lineTo(cx+Math.cos(a)*q*1.12,cy+Math.sin(a)*q*.9)}g.fill();
+ craters.forEach(c=>{g.fillStyle='rgba(0,0,0,.26)';g.beginPath();g.ellipse(cx+c[0]*r,cy+c[1]*r,c[2]*r,c[2]*r*.8,0,0,7);g.fill()})}
+$('h').oninput=$('a').oninput=rock;rock();
+
+/* ---- Reaction start ---- */
+let st='idle',t0=0,tm=[],best=null;const L=[...$('lights').children],say=m=>$('msg').textContent=m,off=()=>L.forEach(l=>l.className='');
+function press(){if(st==='idle'){st='wait';off();say('Wait for it');L.forEach((l,i)=>tm.push(setTimeout(()=>l.className='on',700*(i+1))));
+  tm.push(setTimeout(()=>{off();st='go';say('Go');t0=performance.now()},3500+600+Math.random()*2200))}
+ else if(st==='wait'){tm.forEach(clearTimeout);tm=[];off();st='idle';say('Jump start. Tap to retry')}
+ else{const ms=Math.round(performance.now()-t0);st='idle';tm=[];best=best===null?ms:Math.min(best,ms);say(ms+' ms. Tap to go again');$('best').textContent='Best this visit: '+best+' ms'}}
+$('go').onpointerdown=e=>{if(e.button===0)press()};
+$('go').onkeydown=e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();press()}};
+$('go').onclick=e=>{if(e.detail===0&&e.pointerType==='')press()};
+$('go').onkeyup=e=>{if(e.key===' ')e.preventDefault()};
+addEventListener('resize',()=>{drawOrbit();rock()});
+</script>
+</body>
+</html>
