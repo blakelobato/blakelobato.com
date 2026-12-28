@@ -7,8 +7,8 @@
 <meta name="description" content="Blake Lobato is an aerospace engineer from Las Vegas and Los Angeles, California, working in space systems, missile defense and fault analysis.">
 <meta name="theme-color" content="#090c13">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23090c13'/%3E%3Cellipse cx='16' cy='16' rx='12' ry='5' fill='none' stroke='%23a9c6dc' stroke-width='2' transform='rotate(-28 16 16)'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ff5436'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/saira@5/index.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/saira-extra-condensed@5/700.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400..700&family=Saira+Extra+Condensed:wght@700&display=swap">
+
 <style>
 :root{--bg:#090c13;--panel:#111722;--line:#273142;--text:#eaf0f5;--mute:#9dabbb;--hot:#ff5436;--ice:#a9c6dc;--amber:#ffb545;
 --disp:"Saira Extra Condensed","Arial Narrow",Impact,sans-serif;--body:"Saira Variable",Saira,system-ui,sans-serif}
@@ -110,13 +110,13 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute)}
  .contact li a span.mute{grid-column:1/-1;grid-row:2}
  svg .node text{font-size:17px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.hero{background:radial-gradient(circle at 72% 50%,#1a3049 0,#0d1622 34%,var(--bg) 64%)}.intro p{max-width:42ch;font-size:1.15rem}.stops,.detail{border:0}.stops{grid-template-columns:1fr;gap:16px;padding-top:56px}.stops button,.stops button:last-child{display:flex;flex-direction:column;gap:10px;background:var(--panel);border:1px solid var(--line);border-top:3px solid #50627a;border-radius:8px;padding:24px;transition:border-color .2s,background .2s}.stops small{color:var(--ice);font-size:.9rem}.stops strong{font:700 1.8rem/1.05 var(--disp);color:var(--text)}.stops span{color:var(--mute);line-height:1.5}.stops button:hover{border-color:var(--ice)}.stops [aria-pressed=true],.stops [aria-pressed=true]:last-child{border-top-color:var(--hot);background:#182130}#work .two>div:last-child,#project .two>div:first-child{background:#0c121b;border:1px solid var(--line);border-radius:10px;padding:clamp(14px,2.4vw,28px)}.read{color:var(--amber)}#work+section .two{border-top:1px solid var(--line);padding-top:64px}h2{font-size:clamp(2.5rem,4.6vw,3.8rem)}.contact ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:32px}.contact li a{grid-template-columns:1fr auto;gap:12px;height:100%;align-content:start;padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:8px;transition:border-color .2s}.contact li a span.mute{grid-column:1/-1;grid-row:2}.contact li a:hover{border-color:var(--ice)}.contact li:first-child h3{font-size:1.9rem}.contact li:first-child a{border-color:var(--hot)}#start{border-top:1px solid var(--line);background:radial-gradient(ellipse at 50% 65%,#241114,var(--bg) 62%)}#go{max-width:820px;background:#0c0d13}svg .node:focus-visible rect{stroke:var(--text)}@media(min-width:861px){.stops{grid-template-columns:repeat(6,1fr)}.stops button,.stops button:last-child{grid-column:span 2}.stops button:nth-child(-n+2){grid-column:span 3;padding:32px}.stops button:nth-child(-n+2) strong{font-size:2.5rem}}@media(max-width:860px){html{scroll-padding-top:118px}header .wrap{flex-wrap:wrap;height:auto;gap:0 16px;padding-top:8px}nav{display:flex;order:3;width:100%;overflow-x:auto;gap:22px}nav a{padding:10px 0;white-space:nowrap}#orbit{margin:-50px 0 -60px}#rock{height:250px}#project .lead{order:-1}}@media(max-width:600px){svg .node text{font-size:12px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
  <a class="brand" href="#top">Blake Lobato</a>
- <nav aria-label="Main"><a href="#work">Work</a><a href="#project">Project</a><a href="#start">Lights out</a><a href="#life">Off the clock</a></nav>
+ <nav aria-label="Main"><a href="#work">Work</a><a href="#project">Project</a><a href="#links">Links</a><a href="#start">Lights out</a><a href="#life">Off the clock</a></nav>
  <a class="btn" href="https://www.linkedin.com/in/blake-l-b436bb170/">LinkedIn</a>
 </div></header>
 
@@ -124,14 +124,14 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute)}
 <div class="hero"><div class="wrap">
  <div class="intro">
   <h1>Blake Lobato</h1>
-  <p>Aerospace engineer working across space systems and defense technology. Las Vegas and Los Angeles, California.</p>
+  <p>Aerospace engineer with experience in satellite systems, missile defense and fault analysis at Raytheon Technologies (RTX) and ASCA Inc. M.S. in Space Systems Engineering, Johns Hopkins. Las Vegas and Los Angeles.</p>
   <a class="btn" href="#work">See the work</a>
  </div>
  <canvas id="orbit" role="img" aria-label="Five satellites orbiting a planet, one for each stop in Blake's education and career. Use the buttons below to choose one."></canvas>
 </div></div>
 <div class="wrap">
  <div class="stops" id="stops" role="group" aria-label="Education and career"></div>
- <div class="detail" aria-live="polite"><h3 id="dT"></h3><p id="dP"></p></div>
+ 
 </div>
 
 <section id="work"><div class="wrap two">
@@ -147,7 +147,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute)}
  </div>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap two"><h2>Tested before it flies</h2><div class="lead"><p>At Raytheon Technologies (RTX), Blake worked on space satellite systems, including time on the test floor for acceptance testing.</p><p>Acceptance testing is where finished hardware has to show it meets its requirements before it is delivered.</p></div></div></section><section id="project" class="band"><div class="wrap two">
+<section style="padding-top:0"><div class="wrap two"><h2>Tested before it flies</h2><div class="lead"><p>At Raytheon Technologies (RTX), Blake did systems engineering on space satellite systems and missile defense platforms, including time on the test floor for acceptance testing.</p><p>Acceptance testing is where finished hardware has to show it meets its requirements before it is delivered.</p></div></div></section><section id="project" class="band"><div class="wrap two">
  <div>
   <canvas id="rock" role="img" aria-label="Drawing of an asteroid that changes with the brightness and reflectivity sliders"></canvas>
   <div class="read" id="diam"></div>
@@ -163,7 +163,15 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute)}
  </div>
 </div></section>
 
-<section id="start"><div class="wrap start">
+<section class="contact" id="links"><div class="wrap">
+ <h2>Find Blake</h2>
+ <ul>
+  <li><a href="https://www.linkedin.com/in/blake-l-b436bb170/"><h3>LinkedIn</h3><span class="mute">Experience and the best way to get in touch</span><span aria-hidden="true">↗</span></a></li>
+  <li><a href="https://github.com/blakelobato"><h3>GitHub</h3><span class="mute">Data science and machine learning code</span><span aria-hidden="true">↗</span></a></li>
+  <li><a href="https://www.youtube.com/@blakelobato3754"><h3>YouTube</h3><span class="mute">Blake's channel</span><span aria-hidden="true">↗</span></a></li>
+  <li><a href="https://www.maxpreps.com/nv/las-vegas/bishop-gorman-gaels/athletes/blake-lobato/?careerid=bvo6mnmlor5aa"><h3>MaxPreps</h3><span class="mute">High school athletics at Bishop Gorman</span><span aria-hidden="true">↗</span></a></li>
+ </ul>
+</div></section><section id="start"><div class="wrap start">
  <h2>Lights out on the Strip</h2>
  <p>Five red lights come on. When they all go dark, tap as fast as you can.</p>
  <button id="go" style="margin-top:30px"><span class="lights" id="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="msg" aria-live="polite">Tap to start</span><span class="mute" id="best">Space bar works too</span></button>
@@ -178,15 +186,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute)}
  </div>
 </div></section>
 
-<section class="contact" id="links"><div class="wrap">
- <h2>Find Blake</h2>
- <ul>
-  <li><a href="https://www.linkedin.com/in/blake-l-b436bb170/"><h3>LinkedIn</h3><span class="mute">Experience and the best way to get in touch</span><span aria-hidden="true">↗</span></a></li>
-  <li><a href="https://github.com/blakelobato"><h3>GitHub</h3><span class="mute">Data science and machine learning code</span><span aria-hidden="true">↗</span></a></li>
-  <li><a href="https://www.youtube.com/@blakelobato3754"><h3>YouTube</h3><span class="mute">Blake's channel</span><span aria-hidden="true">↗</span></a></li>
-  <li><a href="https://www.maxpreps.com/nv/las-vegas/bishop-gorman-gaels/athletes/blake-lobato/?careerid=bvo6mnmlor5aa"><h3>MaxPreps</h3><span class="mute">High school athletics at Bishop Gorman</span><span aria-hidden="true">↗</span></a></li>
- </ul>
-</div></section>
+
 </main>
 <footer><div class="wrap">Blake Lobato, aerospace engineer</div></footer>
 
@@ -201,11 +201,11 @@ const STOPS=[
  ['Bishop Gorman','Bishop Gorman High School','Las Vegas, Nevada. Where it started, in the classroom and in high school athletics.'],
  ['Arizona','University of Arizona','B.S. in Aerospace Engineering, with minors in Mechanical Engineering and in Statistics & Data Science.'],
  ['Johns Hopkins','Johns Hopkins University','M.S. in Space Systems Engineering.'],
- ['ASCA','ASCA Inc.','Redondo Beach, California. Fault propagation and failure modes for a Small Business Innovation Research (SBIR) proposal, traced forward in finite time steps and retroactively from the failure.'],
+ ['ASCA','ASCA Inc.','Redondo Beach, California. Fault propagation and failure modes for an SBIR proposal.'],
  ['Raytheon (RTX)','Raytheon Technologies (RTX)','Systems engineering on space satellite systems and missile defense platforms, including time on the test floor for acceptance testing.']];
 let sel=4;
-STOPS.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s[0];b.onclick=()=>pick(i);$('stops').append(b)});
-function pick(i){sel=i;[...$('stops').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('dT').textContent=STOPS[i][1];$('dP').textContent=STOPS[i][2];if(calm)drawOrbit()}
+[4,3,2,1,0].forEach(i=>{const s=STOPS[i],b=document.createElement('button');b.dataset.i=i;b.innerHTML='<small>'+(i>2?'Experience':'Education')+'</small><strong>'+s[1]+'</strong><span>'+s[2]+'</span>';b.onclick=()=>pick(i);$('stops').append(b)});
+function pick(i){sel=i;[...$('stops').children].forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i));if(calm)drawOrbit()}
 
 /* ---- Orbit map ---- */
 const oc=$('orbit');let yaw=.5,pitch=.42,t=0,drag=null,moved=0,sats=[];
@@ -219,7 +219,7 @@ function drawOrbit(){const[g,w,h]=fit(oc),R=Math.min(w,h)*.49,cx=w/2,cy=h/2,pr=R
   for(let k=0;k<120;k++){const a=orb(o,k/120*6.2832),b=orb(o,(k+1)/120*6.2832);if((a[2]>0)!==front)continue;
    const A=P(a),B=P(b);g.beginPath();g.moveTo(...A);g.lineTo(...B);g.stroke()}});
  path(false);
- const gr=g.createRadialGradient(cx-pr*.5,cy-pr*.55,pr*.1,cx,cy,pr);gr.addColorStop(0,'#41607c');gr.addColorStop(.55,'#1b2c40');gr.addColorStop(1,'#0c131e');
+ const gl=g.createRadialGradient(cx,cy,pr*.9,cx,cy,pr*1.45);gl.addColorStop(0,'rgba(120,180,225,.34)');gl.addColorStop(1,'rgba(120,180,225,0)');g.fillStyle=gl;g.beginPath();g.arc(cx,cy,pr*1.45,0,7);g.fill();const gr=g.createRadialGradient(cx-pr*.5,cy-pr*.55,pr*.1,cx,cy,pr);gr.addColorStop(0,'#6f9fc4');gr.addColorStop(.55,'#24435f');gr.addColorStop(1,'#0c131e');
  g.fillStyle=gr;g.beginPath();g.arc(cx,cy,pr,0,7);g.fill();
  g.strokeStyle='rgba(169,198,220,.2)';g.lineWidth=1;
  const arc=f=>{g.beginPath();let pen=false;for(let k=0;k<=60;k++){const p=rot(f(k/60*6.2832));if(p[2]>0){const q=[cx+p[0]*pr,cy-p[1]*pr];pen?g.lineTo(...q):g.moveTo(...q);pen=true}else pen=false}g.stroke()};
@@ -227,7 +227,7 @@ function drawOrbit(){const[g,w,h]=fit(oc),R=Math.min(w,h)*.49,cx=w/2,cy=h/2,pr=R
  [-.6,-.3,0,.3,.6].forEach(l=>arc(a=>[Math.cos(a)*Math.sqrt(1-l*l),l,Math.sin(a)*Math.sqrt(1-l*l)]));
  path(true);
  sats=ORB.map((o,i)=>{const p=orb(o,o[2]+t*.32/Math.pow(o[0],1.5)),q=P(p);return{i,x:q[0],y:q[1],hid:p[2]<0&&Math.hypot(q[0]-cx,q[1]-cy)<pr}});
- g.font='600 15px "Saira Variable",sans-serif';g.textBaseline='middle';
+ g.font='600 15px "Saira",sans-serif';g.textBaseline='middle';
  sats.forEach(s=>{if(s.hid)return;const on=s.i===sel;g.fillStyle=on?'#ff5436':'#a9c6dc';g.save();g.translate(s.x,s.y);g.rotate(-.5);
   g.fillRect(-4,-4,8,8);g.fillRect(-15,-2.5,9,5);g.fillRect(6,-2.5,9,5);g.restore();
   if(on){const n=STOPS[s.i][0],tw=g.measureText(n).width,left=s.x+24+tw>w;g.fillStyle='rgba(9,12,19,.8)';const lx=left?s.x-24-tw:s.x+22;g.fillRect(lx-5,s.y-12,tw+10,24);g.fillStyle='#eaf0f5';g.fillText(n,lx,s.y+1)}})}
@@ -243,14 +243,14 @@ pick(4);drawOrbit();if(!calm)requestAnimationFrame(loop);
 /* ---- Fault propagation ---- */
 const N={solar:['Solar array',90,45],batt:['Battery',90,150],bus:['Power bus',90,255],star:['Star tracker',320,45],cpu:['Flight computer',320,150],wheel:['Reaction wheels',320,255],radio:['Radio',90,360],point:['Pointing',550,150],pay:['Payload',550,255],down:['Downlink',550,360]};
 const E=[['solar','batt'],['batt','bus'],['bus','cpu'],['bus','wheel'],['bus','radio'],['star','cpu'],['cpu','wheel'],['wheel','point'],['point','pay'],['pay','down'],['radio','down']];
-const F=$('fault'),NS='http://www.w3.org/2000/svg',mk=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
+const SM=matchMedia('(max-width:600px)').matches,BW=SM?106:156;if(SM){$('fault').setAttribute('viewBox','0 0 350 400');for(const k in N)N[k][1]={90:57,320:175,550:293}[N[k][1]]}const F=$('fault'),NS='http://www.w3.org/2000/svg',mk=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
 const edges=E.map(([a,b])=>({a,b,el:mk('line',{class:'edge',x1:N[a][1],y1:N[a][2],x2:N[b][1],y2:N[b][2]},F)})),nodes={};let timers=[];
-for(const k in N){const[l,x,y]=N[k],g=mk('g',{class:'node',tabindex:0,role:'button','aria-label':'Fail '+l},F);mk('rect',{x:x-78,y:y-24,width:156,height:48,rx:5},g);mk('text',{x,y:y+5},g).textContent=l;g.onclick=()=>fail(k);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fail(k)}};nodes[k]=g}
+for(const k in N){const[l,x,y]=N[k],g=mk('g',{class:'node',tabindex:0,role:'button','aria-label':'Fail '+l},F);mk('rect',{x:x-BW/2,y:y-24,width:BW,height:48,rx:5},g);mk('text',{x,y:y+5},g).textContent=l;g.onclick=()=>fail(k);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fail(k)}};nodes[k]=g}
 function clear(){timers.forEach(clearTimeout);timers=[];for(const k in nodes)nodes[k].setAttribute('class','node');edges.forEach(e=>e.el.setAttribute('class','edge'));$('fMsg').textContent='All systems nominal.'}
 function fail(k){clear();const dep={[k]:0},q=[k];nodes[k].setAttribute('class','node src');
  while(q.length){const a=q.shift();edges.filter(e=>e.a===a).forEach(e=>{const d=dep[a]+1;timers.push(setTimeout(()=>e.el.setAttribute('class','edge on'),calm?0:d*420-210));
   if(!(e.b in dep)){dep[e.b]=d;q.push(e.b);timers.push(setTimeout(()=>nodes[e.b].setAttribute('class','node on'),calm?0:d*420))}})}
- const n=Object.keys(dep).length-1;$('fMsg').textContent=N[k][0]+' failed. '+(n?n+' more '+(n===1?'part is':'parts are')+' affected.':'Nothing else is affected.')}
+ const hit=Object.keys(dep).slice(1).map(x=>N[x][0]);$('fMsg').textContent=N[k][0]+' failed. '+(hit.length?'Also affected: '+hit.join(', ')+'.':'Nothing else is affected.')}
 $('fReset').onclick=clear;
 
 /* ---- Asteroid size: D(km) = 1329 / sqrt(albedo) * 10^(-H/5) ---- */
@@ -258,7 +258,7 @@ const craters=[[-.35,-.2,.2],[.25,.28,.26],[.32,-.38,.13],[-.15,.42,.12],[-.55,.
 function rock(){const H=+$('h').value,A=+$('a').value,D=1329/Math.sqrt(A)*Math.pow(10,-H/5);
  $('hV').textContent=H.toFixed(1);$('aV').textContent=A.toFixed(2);
  $('diam').textContent=D>=1?D.toFixed(1)+' km across':Math.round(D*1000)+' m across';
- const[g,w,h]=fit($('rock')),r=34+(Math.log10(D)+2)/4*115,L=Math.round(20+A*52),cx=w/2,cy=h/2;
+ const[g,w,h]=fit($('rock')),r=(34+(Math.log10(D)+2)/4*115)*h/330,L=Math.round(20+A*52),cx=w/2,cy=h/2;
  const gr=g.createRadialGradient(cx-r*.45,cy-r*.5,r*.1,cx,cy,r*1.15);gr.addColorStop(0,`hsl(28 14% ${L+22}%)`);gr.addColorStop(1,`hsl(24 14% ${L*.4}%)`);
  g.fillStyle=gr;g.beginPath();for(let k=0;k<=90;k++){const a=k/90*6.28319,q=r*(1+.07*Math.sin(3*a+1)+.045*Math.sin(5*a)+.02*Math.sin(11*a));g.lineTo(cx+Math.cos(a)*q*1.12,cy+Math.sin(a)*q*.9)}g.fill();
  craters.forEach(c=>{g.fillStyle='rgba(0,0,0,.26)';g.beginPath();g.ellipse(cx+c[0]*r,cy+c[1]*r,c[2]*r,c[2]*r*.8,0,0,7);g.fill()})}
